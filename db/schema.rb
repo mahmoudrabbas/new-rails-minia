@@ -45,5 +45,5 @@ ActiveRecord::Schema[8.1].define(version: 2026_06_07_154703) do
 
   add_foreign_key "post_editors", "editors"
   add_foreign_key "post_editors", "posts"
-  add_foreign_key "posts", "creators"
+  add_foreign_key "posts", "users", column: "creator_id"
 end
